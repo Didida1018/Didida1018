@@ -7,6 +7,7 @@
 记录学习，分享代码，探索新的想法。
 
 [![个人网站](https://img.shields.io/badge/Personal_Website-0D9488?style=flat-square)](https://didida1018.github.io/)
+[![科研成果](https://img.shields.io/badge/Research-475569?style=flat-square)](https://didida1018.github.io/research.html)
 [![经历记录](https://img.shields.io/badge/Journey-475569?style=flat-square)](https://didida1018.github.io/life.html)
 [![开源项目](https://img.shields.io/badge/Repositories-475569?style=flat-square&logo=github)](https://github.com/Didida1018?tab=repositories)
 
@@ -30,6 +31,6 @@
 ![Systems](https://img.shields.io/badge/Systems-475569?style=flat-square)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
-## 经历与记录 · Journey
+## 科研与经历 · Research & Journey
 
-在 [个人网站](https://didida1018.github.io/) 中浏览项目和个人介绍，或前往 [经历与照片墙](https://didida1018.github.io/life.html) 查看持续更新的记录。
+在 [个人网站](https://didida1018.github.io/) 中浏览项目和个人介绍、在 [科研成果页](https://didida1018.github.io/research.html) 整理论文与研究记录，或前往 [经历与照片墙](https://didida1018.github.io/life.html) 查看持续更新的记录。
